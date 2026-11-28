@@ -1,0 +1,5 @@
+data/*.MP4
+data/*.mp4
+jobs/
+__pycache__/
+*.pyc
